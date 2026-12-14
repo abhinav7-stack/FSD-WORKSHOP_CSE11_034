@@ -69,6 +69,7 @@ app.get("/user/:id", (req, res) => {
     });
 });
 
+
 app.get("/registered", (req, res) => {
     const registeredUsers = userdata.filter(
         user => user.reg === "newdata"
